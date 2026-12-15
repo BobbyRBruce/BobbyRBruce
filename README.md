@@ -14,9 +14,9 @@ Personal website: <https://www.bobbybruce.net>.
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3935](https://github.com/gem5/gem5/pull/3935) in [gem5/gem5](https://github.com/gem5/gem5)
-2. 🎉 Merged PR [#3931](https://github.com/gem5/gem5/pull/3931) in [gem5/gem5](https://github.com/gem5/gem5)
-3. 💪 Opened PR [#3935](https://github.com/gem5/gem5/pull/3935) in [gem5/gem5](https://github.com/gem5/gem5)
-4. 💪 Opened PR [#3931](https://github.com/gem5/gem5/pull/3931) in [gem5/gem5](https://github.com/gem5/gem5)
-5. 🎉 Merged PR [#3908](https://github.com/gem5/gem5/pull/3908) in [gem5/gem5](https://github.com/gem5/gem5)
+1. ❌ Closed PR [#3943](https://github.com/gem5/gem5/pull/3943) in [gem5/gem5](https://github.com/gem5/gem5)
+2. 💪 Opened PR [#3943](https://github.com/gem5/gem5/pull/3943) in [gem5/gem5](https://github.com/gem5/gem5)
+3. 🎉 Merged PR [#3942](https://github.com/gem5/gem5/pull/3942) in [gem5/gem5](https://github.com/gem5/gem5)
+4. 🎉 Merged PR [#3939](https://github.com/gem5/gem5/pull/3939) in [gem5/gem5](https://github.com/gem5/gem5)
+5. 💪 Opened PR [#3942](https://github.com/gem5/gem5/pull/3942) in [gem5/gem5](https://github.com/gem5/gem5)
 <!--END_SECTION:activity-->
