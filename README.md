@@ -14,9 +14,9 @@ Personal website: <https://www.bobbybruce.net>.
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3941](https://github.com/gem5/gem5/issues/3941#issuecomment-7755035782) in [gem5/gem5](https://github.com/gem5/gem5)
-2. ❌ Closed PR [#3943](https://github.com/gem5/gem5/pull/3943) in [gem5/gem5](https://github.com/gem5/gem5)
-3. 💪 Opened PR [#3943](https://github.com/gem5/gem5/pull/3943) in [gem5/gem5](https://github.com/gem5/gem5)
-4. 🎉 Merged PR [#3942](https://github.com/gem5/gem5/pull/3942) in [gem5/gem5](https://github.com/gem5/gem5)
-5. 🎉 Merged PR [#3939](https://github.com/gem5/gem5/pull/3939) in [gem5/gem5](https://github.com/gem5/gem5)
+1. 🎉 Merged PR [#3962](https://github.com/gem5/gem5/pull/3962) in [gem5/gem5](https://github.com/gem5/gem5)
+2. 💪 Opened PR [#3962](https://github.com/gem5/gem5/pull/3962) in [gem5/gem5](https://github.com/gem5/gem5)
+3. 🎉 Merged PR [#3961](https://github.com/gem5/gem5/pull/3961) in [gem5/gem5](https://github.com/gem5/gem5)
+4. 💪 Opened PR [#3961](https://github.com/gem5/gem5/pull/3961) in [gem5/gem5](https://github.com/gem5/gem5)
+5. 🗣 Commented on [#3941](https://github.com/gem5/gem5/issues/3941#issuecomment-7755035782) in [gem5/gem5](https://github.com/gem5/gem5)
 <!--END_SECTION:activity-->
