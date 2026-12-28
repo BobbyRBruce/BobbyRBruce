@@ -14,9 +14,9 @@ Personal website: <https://www.bobbybruce.net>.
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#3292](https://github.com/gem5/gem5/pull/3292) in [gem5/gem5](https://github.com/gem5/gem5)
-2. 🗣 Commented on [#3292](https://github.com/gem5/gem5/pull/3292#issuecomment-8040984495) in [gem5/gem5](https://github.com/gem5/gem5)
-3. ❌ Closed PR [#3753](https://github.com/gem5/gem5/pull/3753) in [gem5/gem5](https://github.com/gem5/gem5)
-4. 🎉 Merged PR [#3940](https://github.com/gem5/gem5/pull/3940) in [gem5/gem5](https://github.com/gem5/gem5)
-5. 💪 Opened PR [#92](https://github.com/gem5/gem5-resources/pull/92) in [gem5/gem5-resources](https://github.com/gem5/gem5-resources)
+1. 💪 Opened PR [#4016](https://github.com/gem5/gem5/pull/4016) in [gem5/gem5](https://github.com/gem5/gem5)
+2. 💪 Opened PR [#94](https://github.com/gem5/gem5-resources/pull/94) in [gem5/gem5-resources](https://github.com/gem5/gem5-resources)
+3. 💪 Opened PR [#4015](https://github.com/gem5/gem5/pull/4015) in [gem5/gem5](https://github.com/gem5/gem5)
+4. 💪 Opened PR [#93](https://github.com/gem5/gem5-resources/pull/93) in [gem5/gem5-resources](https://github.com/gem5/gem5-resources)
+5. 💪 Opened PR [#4013](https://github.com/gem5/gem5/pull/4013) in [gem5/gem5](https://github.com/gem5/gem5)
 <!--END_SECTION:activity-->
